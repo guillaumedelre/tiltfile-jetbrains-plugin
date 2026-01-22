@@ -1,0 +1,23 @@
+# Gradle
+.gradle/
+build/
+
+# IntelliJ / JetBrains IDEs
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# OS/filesystem
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local env
+local.properties
+
+#IA
+AGENTS.md

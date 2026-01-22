@@ -1,0 +1,24 @@
+<idea-plugin>
+    <id>com.gdelre.tiltfile</id>
+    <name>Tiltfile Support</name>
+    <vendor>gdelre</vendor>
+    <description><![CDATA[
+    Support for Tiltfile: syntax highlighting and completion.
+    ]]></description>
+    <depends>com.intellij.modules.platform</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <fileType
+                name="Tiltfile"
+                implementationClass="com.gdelre.tilt.TiltFileType"
+                fieldName="INSTANCE"
+                language="Tilt"
+                extensions="tiltfile;tilt"
+                fileNames="Tiltfile"
+        />
+        <lang.parserDefinition language="Tilt" implementationClass="com.gdelre.tilt.TiltParserDefinition"/>
+        <lang.syntaxHighlighterFactory language="Tilt" implementationClass="com.gdelre.tilt.TiltSyntaxHighlighterFactory"/>
+        <completion.contributor language="Tilt" implementationClass="com.gdelre.tilt.TiltCompletionContributor"/>
+        <lang.commenter language="Tilt" implementationClass="com.gdelre.tilt.TiltCommenter"/>
+    </extensions>
+</idea-plugin>
