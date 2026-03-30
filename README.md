@@ -10,7 +10,7 @@ Support for Tiltfile in JetBrains IDEs (targeting PhpStorm).
 
 ## Compatibility
 - Since build: 233
-- Until build: 253.*
+- Until build: 261.*
 
 ## Build the plugin
 
