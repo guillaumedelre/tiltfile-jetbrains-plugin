@@ -23,7 +23,7 @@ kotlin {
 tasks {
     patchPluginXml {
         sinceBuild.set("233")
-        untilBuild.set("253.*")
+        untilBuild.set("262.*")
         pluginDescription.set(
             """
             Support for Tiltfile: syntax highlighting and completion.
